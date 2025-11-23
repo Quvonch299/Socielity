@@ -4,7 +4,7 @@ export default function MobileCalculator() {
   const [display, setDisplay] = useState("0");
 
   const append = (val) => {
-    if (display === "0" && val !== ".") setDisplay(val);
+    if (display == "0" && val !== ".") setDisplay(val);
     else setDisplay(display + val);
   };
 
@@ -24,7 +24,7 @@ export default function MobileCalculator() {
 
   const calculate = () => {
     try {
-      // eslint-disable-next-line no-eval
+   
       const result = eval(display);
       setDisplay(result.toString());
     } catch {
@@ -41,7 +41,8 @@ export default function MobileCalculator() {
   ];
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100 p-4 font-sans">
+    
+    <div className="flex flex-col  items-center justify-center min-h-screen bg-gray-100 p-4 font-sans">
       <div className="bg-black text-white text-right text-4xl rounded-3xl w-80 p-6 mb-6 shadow-lg">
         {display}
       </div>
