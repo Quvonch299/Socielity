@@ -43,7 +43,7 @@ export default function MobileCalculator() {
   return (
     
     <div className="flex flex-col  items-center justify-center min-h-screen bg-gray-100 p-4 font-sans">
-      <div className="bg-black text-white text-right text-4xl rounded-3xl w-80 p-6 mb-6 shadow-lg">
+      <div className="bg-black text-[#fff] text-right text-4xl rounded-3xl w-80 p-6 mb-6 shadow-lg">
         {display}
       </div>
 
